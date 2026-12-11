@@ -31,3 +31,12 @@ PRO includes the Free tools and adds the editing and export workflows listed bel
 Game assets are read from your local files. Preview and export coverage depends on the assets available and the format variants the tool supports.
 
 In the Free edition, use **Buy Pro Version** in the main window for purchase information.
+
+## Contact:
+
+Email: rice_powder9@gmail.com
+Telegram: @rice_powder
+
+## Shop:
+
+https://buymeacoffee.com/rice_powder/e/447005
