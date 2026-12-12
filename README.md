@@ -32,11 +32,14 @@ Game assets are read from your local files. Preview and export coverage depends 
 
 In the Free edition, use **Buy Pro Version** in the main window for purchase information.
 
-## Contact:
+## Contact
 
-Email: rice_powder9@gmail.com
+Email: rice_powder9@gmail.com  
 Telegram: @rice_powder
 
-## Shop:
+## Download Free Version
+https://github.com/ricepowder1/jx2resourcemanager/tree/main/Download
+
+## Shop
 
 https://buymeacoffee.com/rice_powder/e/447005
