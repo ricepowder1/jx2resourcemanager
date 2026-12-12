@@ -1,4 +1,4 @@
-<img width="1363" height="729" alt="Preview 1" src="https://github.com/user-attachments/assets/4a86a8d9-21f4-4d65-a855-2aef0193f95a" /># JX2 Resource Manager
+# JX2 Resource Manager
 
 **Current version · 4.0**  
 **Platform · Windows x86**
