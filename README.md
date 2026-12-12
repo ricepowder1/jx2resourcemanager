@@ -1,9 +1,17 @@
-# JX2 Resource Manager
+<img width="1363" height="729" alt="Preview 1" src="https://github.com/user-attachments/assets/4a86a8d9-21f4-4d65-a855-2aef0193f95a" /># JX2 Resource Manager
 
 **Current version · 4.0**  
 **Platform · Windows x86**
 
 JX2 Resource Manager is a desktop toolkit for browsing, previewing, extracting, and repacking JX game assets. It works with loose game files and PAK archives. Its built-in studios let you inspect maps, effects, and skill casts using assets from your game folder.
+
+## Screnshot
+<img width="1363" height="729" alt="Preview 1" src="https://github.com/user-attachments/assets/ec332904-8112-467a-a476-6c79d30bb226" />
+<img width="1365" height="730" alt="Preview 2" src="https://github.com/user-attachments/assets/e146e026-2ab8-4b60-970d-e22ce1214fb6" />
+<img width="1365" height="730" alt="Preview 3" src="https://github.com/user-attachments/assets/ee2e607e-509c-481c-abfa-03cc9b82a916" />
+<img width="1365" height="730" alt="Preview 4" src="https://github.com/user-attachments/assets/4e2e8533-db1e-410a-b88b-807ccabc191b" />
+<img width="1365" height="730" alt="Preview 5" src="https://github.com/user-attachments/assets/a720d30b-e207-41b9-9266-e94a09b2949a" />
+
 
 ## Free and PRO editions
 
