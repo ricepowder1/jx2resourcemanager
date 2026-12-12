@@ -15,7 +15,7 @@ PRO includes the Free tools and adds the editing and export workflows listed bel
 | **Batch Extractor** | Extract resources from a path list or PAK manifest. Keep the original folder structure when needed. | Enable **Decrypt** for configured encrypted resources during extraction. |
 | **Pack Folder** | Create a PAK and its companion `.pak.txt` manifest from a folder. Choose **Fragmented SPR** or **Normal SPR** packing. | Same features. |
 | **MTL Viewer** | Inspect materials, copy texture references, and extract referenced textures. | Same features. |
-| **NPC Viewer** and **Equipment Viewer** | Browse assets, preview 2D sprites and available 3D models, and inspect animations and the 3D skeleton. | Export sprite assets and supported 3D models as GLB. |
+| **NPC Viewer** and **Equipment Viewer** | Browse assets, preview 2D sprites and available 3D models, and inspect animations and the 3D skeleton. | Export sprite assets and supported 3D models as GLB or 2D sprites. |
 | **Map Extractor** | Open the dialog, browse map IDs and names, and inspect map rectangles and region counts. | Extract selected maps. Include sprite frames to create a `MapCoordinate.txt` file for Map Painter. |
 | **Map Painter** | PRO required. | Rebuild map images from `MapCoordinate.txt`. Select the scale and layers, then save the result as PNG, JPG, or BMP. |
 | **Map Studio** | Explore maps, toggle layers, and inspect map placements and Building lights. Preview edits in the viewport. | Save map edits, create or clone a map, and export map images, minimaps, original assets, or tiles, sounds, and coordinates. |
