@@ -43,7 +43,8 @@ In the Free edition, use **Buy Pro Version** in the main window for purchase inf
 ## Contact
 
 Email: rice_powder9@gmail.com  
-Telegram: @rice_powder
+Telegram: @rice_powder  
+Youtube: https://www.youtube.com/@rice_powder
 
 ## Download Free Version
 https://github.com/ricepowder1/jx2resourcemanager/tree/main/Download
