@@ -40,6 +40,6 @@ Telegram: @rice_powder
 ## Download Free Version
 https://github.com/ricepowder1/jx2resourcemanager/tree/main/Download
 
-## Shop
+## Buy Pro Version
 
 https://buymeacoffee.com/rice_powder/e/447005
